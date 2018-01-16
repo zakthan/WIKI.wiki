@@ -22,6 +22,7 @@ java.security.Security.setProperty("networkaddress.cache.ttl" , "60");
 
 
 == Networking JAVA Properties
+
 networkaddress.cache.ttl
 Specified in java.security to indicate the caching policy for successful name lookups from the name service.. The value is specified as integer to indicate the number of seconds to cache the successful lookup.
 A value of -1 indicates "cache forever". The default behavior is to cache forever when a security manager is installed, and to cache for an implementation specific period of time, when a security manager is not installed.
