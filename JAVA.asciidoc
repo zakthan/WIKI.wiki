@@ -15,8 +15,8 @@ To modify the JVM's TTL, set the networkaddress.cache.ttl property value. Use on
 
 ** globally, for all applications that use the JVM. Set networkaddress.cache.ttl in the $JAVA_HOME/jre/lib/security/java.security file:
 
-networkaddress.cache.ttl=60
-for your application only, set networkaddress.cache.ttl in your application's initialization code:**
+networkaddress.cache.ttl=60 **
+for your application only, set networkaddress.cache.ttl in your application's initialization code:
 
 java.security.Security.setProperty("networkaddress.cache.ttl" , "60");
 
