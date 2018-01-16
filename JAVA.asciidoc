@@ -21,4 +21,9 @@ for your application only, set networkaddress.cache.ttl in your application's in
 java.security.Security.setProperty("networkaddress.cache.ttl" , "60");
 
 
+== Networking JAVA Properties
+networkaddress.cache.ttl
+Specified in java.security to indicate the caching policy for successful name lookups from the name service.. The value is specified as integer to indicate the number of seconds to cache the successful lookup.
+A value of -1 indicates "cache forever". The default behavior is to cache forever when a security manager is installed, and to cache for an implementation specific period of time, when a security manager is not installed.
+
 [Networking JAVA Properties](https://docs.oracle.com/javase/7/docs/technotes/guides/net/properties.html)
