@@ -6,4 +6,4 @@
 4. Create a trigger for the key you just found, have it fail if the value is >0 
 5. Finally in "IT Services" create a service monitoring the trigger you just created. This IT service will give you the uptime + SLA for the triger and web scenario
 
-"availability report link ":http://graphite.readthedocs.io/en/latest/functions.html#graphite.render.functions.asPercent
+"availability report link" : http://graphite.readthedocs.io/en/latest/functions.html#graphite.render.functions.asPercent
