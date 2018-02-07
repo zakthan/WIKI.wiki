@@ -1,0 +1,7 @@
+= How to generate availability report for web scenario with % ?
+
+1. Create the Web scenario (you already did this)
+2. Go to Monitor -> latest data (not Web!) and you will see your web scanario has generated ~5 metrics with each their own key
+3. Find the key that matches the "Failed steps of scenario". This value will be 0 if the scenario completed or a positive integer indicating the failed step.
+4. Create a trigger for the key you just found, have it fail if the value is >0 
+5. Finally in "IT Services" create a service monitoring the trigger you just created. This IT service will give you the uptime + SLA for the triger and web scenario
