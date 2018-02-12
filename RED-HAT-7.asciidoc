@@ -2,3 +2,6 @@
 
 == View All the Host Names
 hostnamectl status
+
+== Set All the Host Names
+hostnamectl set-hostname name
