@@ -1,4 +1,5 @@
 = INSTALL DOCKER
+
 * Three main ways to install: script, store, or docker-machine
 * get.docker.com script (latest Edge release):     
            
