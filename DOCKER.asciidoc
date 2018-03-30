@@ -6,3 +6,4 @@
             ** curl -sSL https://get.docker.com/ | sh**
 
 * store.docker.com has instructions for each distro
+* Docker requires root.Install Docker and add your user to docker group (in some versions you will still need sudo)
