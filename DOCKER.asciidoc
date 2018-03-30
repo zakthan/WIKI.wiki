@@ -7,3 +7,8 @@
 
 * store.docker.com has instructions for each distro
 * Docker requires root.Install Docker and add your user to docker group (in some versions you will still need sudo)
+* After installing Docker, also get docker-compose and dockermachine
+                      
+                  https://docs.docker.com/machine/install-machine/               
+                  https://docs.docker.com/compose/install/
+
