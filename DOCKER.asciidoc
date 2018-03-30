@@ -1,3 +1,7 @@
+= INSTALL DOCKER
 * Three main ways to install: script, store, or docker-machine
-* get.docker.com script (latest Edge release):      ** curl -sSL https://get.docker.com/ | sh**
-•store.docker.com has instructions for each distro
+* get.docker.com script (latest Edge release):     
+           
+            ** curl -sSL https://get.docker.com/ | sh**
+
+* store.docker.com has instructions for each distro
