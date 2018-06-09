@@ -58,4 +58,13 @@ In summary, each stage of the ITIL® Service Lifecycle provides value to the bus
 
 = ITIL Service Strategy Concepts
 
+== Understanding Services and the Services Portfolio
+
+**A service portfolio** documents the commitments and investments made by a service provider across all customers and market spaces. In other words, the scope of the service portfolio is the complete set of services that a service provider manages. It records present contractual commitments, new service development, and ongoing service improvement plans. The service portfolio also covers third-party services, which are integral part of service offerings to customers. Some third-party services are visible to the customers, like on-site router configuration services, for example. Others, like remote network monitoring services, are not.
+
+Services can be both internal and external. Internal services are delivered between departments or business units, directly support business processes, and rely on an integrated set of services within the organization. Internal customers typically don't see these supporting services. External services, on the other hand, are delivered to external customers, and focus on helping external customers meet their business objectives.
+
+
+
+
 
