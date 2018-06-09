@@ -29,6 +29,7 @@ In summary, each stage of the ITIL® service life cycle has a defined scope.
 == ITIL SL Value
 
 In summary, each stage of the ITIL® Service Lifecycle provides value to the business.
+
 * The service strategy stage provides businesses with the ability to be reliable and valuable service providers. 
 * The service design stage can produce good quality, cost effective IT services.
 *  Service transition provides value that it allows for change and adaptation with minimal disruption. 
