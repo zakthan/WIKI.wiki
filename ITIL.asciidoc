@@ -135,6 +135,14 @@ In summary, challenges to service portfolio management include insufficient acce
 
 
 
+= ITIL Service Strategy Processes
+
+*Demand Management
+*Financial Management for IT
+*Business Relationship Management
+
+
+
 
 
 
