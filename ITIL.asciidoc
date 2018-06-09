@@ -1,4 +1,19 @@
-= ITIL Service Lifecycle
+= Overview of the ITIL Service Lifecycle
+
+== Service Features
+
+A service is a method of providing value to customers by helping them achieve their objectives. 
+
+Services would be a combination of technology, processes, and people's skillsets
+
+In summary, the features of a service are that it achieves outcomes defined by the customer. It reduces the cost of performing the service and it reduces the risk of maintaining the service for the customer.
+
+== Service Value
+
+Services are only successful if they provide value for a customer. To add real value for customers a service must have **utility, be fit for purpose,** and have **warranty, be fit for use.**
+
+
+== ITIL Service Lifecycle
 
 1. Service Strategy
 2. Service Design
@@ -6,7 +21,7 @@
 4. Service Operation
 5. Service Continuous Improvement
 
-== ITIL SL Objectives
+=== ITIL SL Objectives
 
 In summary, each stage in the ITIL® Service Lifecycle has a purpose and particular objectives. 
 
@@ -16,7 +31,7 @@ In summary, each stage in the ITIL® Service Lifecycle has a purpose and particu
 * The service operation stage is designed to ensure that the day-to-day operation of IT services are successful. 
 * The CSI stage is an overarching stage that uses the CSI approach to ensure quality throughout each stage of the lifecycle.
 
-== ITIL SL Scope
+=== ITIL SL Scope
 
 In summary, each stage of the ITIL® service life cycle has a defined scope.
 
@@ -26,7 +41,7 @@ In summary, each stage of the ITIL® service life cycle has a defined scope.
 * The service operation stage is responsible for all the processes and activities required to deliver IT services.
 *  CSI has the scope of maintaining the overall health of IT service management.
 
-== ITIL SL Value
+=== ITIL SL Value
 
 In summary, each stage of the ITIL® Service Lifecycle provides value to the business.
 
