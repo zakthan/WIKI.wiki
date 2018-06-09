@@ -156,6 +156,15 @@ Aspects of service design include:
 * service measurement methods and metrics
 
 
+== Service Solution Considerations
+
+In summary, the service design stage of the ITIL Service Life cycle should be formally structured and should take into account :
+
+*new and existing business requirements
+* alternative design solutions
+* cost
+* organizational readiness 
+* SDP
 
 
 
