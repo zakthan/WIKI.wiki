@@ -64,7 +64,10 @@ In summary, each stage of the ITIL® Service Lifecycle provides value to the bus
 
 Services can be both internal and external. Internal services are delivered between departments or business units, directly support business processes, and rely on an integrated set of services within the organization. Internal customers typically don't see these supporting services. External services, on the other hand, are delivered to external customers, and focus on helping external customers meet their business objectives.
 
+== Understanding Service Providers and Stakeholders
 
+**Service providers** supply IT services to customers. They can take the form of internal service providers, shared service units, and external service providers. 
 
+**Stakeholders** are all those who have an interest in an IT organization. Its projects, its services, its activities, targets, resources, or deliverables from service management. External stakeholders may include organizations, customers, consumers, users, partners, shareholders, owners, and suppliers. Internal stakeholders, or those within a service provider organization, include the groups that deliver services and those that use them.
 
 
