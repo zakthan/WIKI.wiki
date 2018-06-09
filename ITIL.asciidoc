@@ -224,6 +224,29 @@ Are measured so that they can be improved upon.
 
 Process control is the responsibility of the process owner. Who has to ensure that the process objectives are met and that the process is improved and optimized
 
+== Measurement Methods and Metrics
+
+In summary, the design of measurement methods and metrics is the fifth aspect of service design. Measurement methods and metrics should be carefully selected and need to meet specific requirements in order to be effective.
+There are four types of metrics that can be used to measure the capability and performance of processes. These are:
+
+* progress
+* compliance
+* effectiveness 
+* efficiency metrics 
+
+The maturity of a process determines which of these metrics must be emphasized.
+
+== Using a Metrics Tree
+
+* help ensure measurements aligns with business objectives.
+* Allow trends to be discovered over time.
+* Ensure business processes are properly measured. 
+* Help prevent measurement gaps.
+* Help ensure measurement, presentation, and calculation methods are consistent. 
+* Allow complete and accurate information to be available. 
+* Helps ensure that the overall picture of a service performance is informative.
+
+
 
 
 
