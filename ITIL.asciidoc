@@ -1,5 +1,10 @@
 = ITIL Service Lifecycle
 
-1. Service strategy
-2. Service design
+1. Service Strategy
+2. Service Design
+3. Service Transition
+4. Service Operation
+5. Service Continuous Improvement
+
+
 
