@@ -70,4 +70,6 @@ Services can be both internal and external. Internal services are delivered betw
 
 **Stakeholders** are all those who have an interest in an IT organization. Its projects, its services, its activities, targets, resources, or deliverables from service management. External stakeholders may include organizations, customers, consumers, users, partners, shareholders, owners, and suppliers. Internal stakeholders, or those within a service provider organization, include the groups that deliver services and those that use them.
 
+== Identifying Factors that Determine Value
 
+In summary, it is imperative that service providers know their customers' needs and meet those needs. It is also important for service providers to recognize that what customers value is often different from what an organization believes it provides. The three guidelines for uncovering key business outcomes that add value for the customer are to look from the customer's perspective, recognized that value can be provided at different levels. And understand the positive effect that customers perceive a service can have on their business outcome.
