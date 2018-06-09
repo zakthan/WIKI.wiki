@@ -204,13 +204,25 @@ In summary, the benefits of using management architecture to integrate IT needs 
 In summary, a process is a structured set of activities that is designed to accomplish a specific objective.
 The aspects that need to be included in the design of a process are:
 
-* process enablers
-* process input
+* Process enablers
+
+Resources, financial and human resources, for example. As well as the capabilities, skills, and management that enable the process to occur.
+
+* Process input
+
+Consists of data that needs to be carefully defined with the view of generating the desired output
+
 * Process activities
-* procedures
-* work instructions
-* process output
-* process control.
+
+Are measured so that they can be improved upon.
+
+* Procedures
+
+* Work instructions
+* Process output
+* Process control.
+
+Process control is the responsibility of the process owner. Who has to ensure that the process objectives are met and that the process is improved and optimized
 
 
 
