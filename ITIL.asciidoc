@@ -114,6 +114,24 @@ In summary, the fourth stage of the strategy management process is measurement a
 
 In summary, for strategy management to be successful several potential challenges must be overcome including the possibility of conducting strategy management for IT services at the wrong level in the organization. A lack of accurate information about the external environment. A lack of support from stakeholders. A lack of appropriate tools, and knowledge about how to use them. A lack of appropriate document control mechanisms and procedures. And failure to match operational targets to strategic objectives.
 
+== Service Portfolio Management Process Overview
+
+**The service portfolio** is the complete set of services that is managed by a service provider. It includes three categories of service, service pipeline, proposed or in development, service catalog, live or available for deployment, and retired services. 
+
+In summary, the objectives of the service portfolio management process are to track service investment throughout its life cycle. Ensure targeted returns are received. Ensure services are clearly defined and linked. Control services offered. And analyze which services are no longer viable and retire them.
+
+== Service Portfolio Mgmt Define and Analyze Phases
+
+In summary, the first two phases of the service portfolio management process are the define phase and the analyze phase. Define phase activities include identifying and categorizing IT services. Create business cases for all IT services in the service portfolio, identifying new strategies or strategy adjustments for IT services. Identifying all stakeholders with interest in IT strategies, and establishing an effective customer request recording method. Analyze phase activities include, linking each service to a strategy to facilitate value proposition. Determining appropriate services for achieving goals, determining which resources and capabilities are needed. Determining which resources and capabilities are available, and determining service priorities.
+
+== Service Portfolio Mgmt Approve and Charter Phases
+
+In summary, the third phase of service portfolio management is the approve phase. The objective of the approve phase is to determine the feasibility of proposed new IT services. The fourth phase of service portfolio management is the charter phase. The objective of the charter phase is to create a service charter for each new approved service.
+
+
+
+
+
 
 
 
