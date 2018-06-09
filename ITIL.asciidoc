@@ -6,5 +6,14 @@
 4. Service Operation
 5. Service Continuous Improvement
 
+== ITIL SL Objectives
+
+In summary, each stage in the ITIL® Service Lifecycle has a purpose and particular objectives. 
+
+* The service strategy stage is concerned with creating the underlying principles and requirements that will govern the ITIL® Service Lifecycle. 
+* The service design stage is focused on designing new IT services, or modifying existing ones. 
+* The purpose of the service transition stage is to ensure a smooth move of IT services from design to operation. 
+* The service operation stage is designed to ensure that the day-to-day operation of IT services are successful. 
+* The CSI stage is an overarching stage that uses the CSI approach to ensure quality throughout each stage of the lifecycle.
 
 
