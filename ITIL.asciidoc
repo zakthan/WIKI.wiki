@@ -201,7 +201,16 @@ In summary, the benefits of using management architecture to integrate IT needs 
 
 == Features of Process Design
 
-In summary, a process is a structured set of activities that is designed to accomplish a specific objective. The aspects that need to be included in the design of a process are process enablers, process input. Process activities, procedures, work instructions, process output, and process control.
+In summary, a process is a structured set of activities that is designed to accomplish a specific objective.
+The aspects that need to be included in the design of a process are:
+
+* process enablers
+* process input
+* Process activities
+* procedures
+* work instructions
+* process output
+* process control.
 
 
 
