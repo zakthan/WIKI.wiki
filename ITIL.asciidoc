@@ -141,6 +141,20 @@ In summary, challenges to service portfolio management include insufficient acce
 * Financial Management for IT
 * Business Relationship Management
 
+= ITIL Service Design Concepts
+
+== Introduction to Service Design
+
+In summary, service design is a stage of the ITIL service life cycle in which requirements for new or changed services or processes are identified, and solutions that meet these requirements are defined. 
+
+Aspects of service design include: 
+* designing solutions for new or changed services
+* service management information systems and tools
+* technology and management architectures
+* required processes 
+* service measurement methods and metrics
+
+
 
 
 
