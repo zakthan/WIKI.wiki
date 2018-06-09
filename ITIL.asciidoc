@@ -16,4 +16,15 @@ In summary, each stage in the ITIL® Service Lifecycle has a purpose and particu
 * The service operation stage is designed to ensure that the day-to-day operation of IT services are successful. 
 * The CSI stage is an overarching stage that uses the CSI approach to ensure quality throughout each stage of the lifecycle.
 
+== ITIL SL Scope
+
+In summary, each stage of the ITIL® service life cycle has a defined scope.
+
+*  The service strategy stage has the broad scope of determining strategic objectives. 
+* Service design is concerned with designing IT solutions that meet business requirements. 
+* Service transition has the scope of managing all the activities when IT services are packaged, built, tested, and released. 
+* The service operation stage is responsible for all the processes and activities required to deliver IT services.
+*  CSI has the scope of maintaining the overall health of IT service management.
+
+
 
