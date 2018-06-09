@@ -160,11 +160,25 @@ Aspects of service design include:
 
 In summary, the service design stage of the ITIL Service Life cycle should be formally structured and should take into account :
 
-*new and existing business requirements
+* new and existing business requirements
 * alternative design solutions
 * cost
 * organizational readiness 
-* SDP
+* SDP (Service Design Package)
+
+== Service Portfolio Functions and Status Options
+
+
+In summary, the service portfolio contains information about the current status of every service within the organization. When formulating requirements for a new service, status options include requirements, defined, analyzed, approved, and chartered. 
+After the design phase begins, the new service status options are:
+
+* designed
+* developed
+* built
+* test
+* released
+* operational
+* retired
 
 
 
