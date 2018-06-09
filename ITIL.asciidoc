@@ -181,6 +181,28 @@ After the design phase begins, the new service status options are:
 * retired
 
 
+== Features of Architectural Design
+
+In summary, the design of technology and management architectures is the third aspect of the service design phase of the ITIL service life cycle. Architectural design can be defined as the development and maintenance of IT policies, strategies, architectures, designs, documents, plans, and processes. The designs, plans, architectures, and policies that result from architecture design should cover roles and responsibilities. Services, technology, architecture and frameworks, processes and procedures, partners and suppliers, and management method.
+
+== Enterprise Architecture Components and Roles
+
+In summary, as an integrated part of the business architecture, the enterprise architecture includes five major areas. These areas are:
+
+* service architecture
+* application architecture
+* information and data architecture
+* IT infrastructure architecture
+* environmental architecture
+
+== Integrating Technology Management
+
+In summary, the benefits of using management architecture to integrate IT needs with business needs are that management systems become more focused on business needs. More closely aligned to business processes. Less dependent on specific technology and more service-centric. More integrated with other management tools and processes as management standards evolve. It incorporated in end-to-end management systems and processes. More focused on providing quality customer services and more flexible.
+
+== Features of Process Design
+
+In summary, a process is a structured set of activities that is designed to accomplish a specific objective. The aspects that need to be included in the design of a process are process enablers, process input. Process activities, procedures, work instructions, process output, and process control.
+
 
 
 
