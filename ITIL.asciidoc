@@ -129,6 +129,9 @@ In summary, the first two phases of the service portfolio management process are
 In summary, the third phase of service portfolio management is the approve phase. The objective of the approve phase is to determine the feasibility of proposed new IT services. The fourth phase of service portfolio management is the charter phase. The objective of the charter phase is to create a service charter for each new approved service.
 
 
+== Service Portfolio Management Challenges
+
+In summary, challenges to service portfolio management include insufficient access to customer and user information. A lack of formal project and change management. An absence of project or customer portfolios. Failure to consider customers' required business outcomes. Rushed, uninformed decisions. And a lack of defined metrics for measuring value.
 
 
 
