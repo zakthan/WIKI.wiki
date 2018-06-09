@@ -26,5 +26,13 @@ In summary, each stage of the ITIL® service life cycle has a defined scope.
 * The service operation stage is responsible for all the processes and activities required to deliver IT services.
 *  CSI has the scope of maintaining the overall health of IT service management.
 
+== ITIL SL Value
+
+In summary, each stage of the ITIL® Service Lifecycle provides value to the business.
+* The service strategy stage provides businesses with the ability to be reliable and valuable service providers. 
+* The service design stage can produce good quality, cost effective IT services.
+*  Service transition provides value that it allows for change and adaptation with minimal disruption. 
+* The service operation stage puts into practice the plans, designs, and improvements of IT services.
+*  CSI stage can provide tangible value shown through improvements, benefits, return on investment, and value on investment.
 
 
