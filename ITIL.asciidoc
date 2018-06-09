@@ -73,3 +73,8 @@ Services can be both internal and external. Internal services are delivered betw
 == Identifying Factors that Determine Value
 
 In summary, it is imperative that service providers know their customers' needs and meet those needs. It is also important for service providers to recognize that what customers value is often different from what an organization believes it provides. The three guidelines for uncovering key business outcomes that add value for the customer are to look from the customer's perspective, recognized that value can be provided at different levels. And understand the positive effect that customers perceive a service can have on their business outcome.
+
+== Using Assets to Create and Add Value
+
+In summary, one of the ways service providers add value to goods and services is through the use of assets. There are two main types of assets, resources and capabilities. Resource assets include information, infrastructure, applications and financial capital. While capability assets include management, organization, process, and knowledge.
+
