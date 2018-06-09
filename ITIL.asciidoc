@@ -12,6 +12,10 @@ In summary, the features of a service are that it achieves outcomes defined by t
 
 Services are only successful if they provide value for a customer. To add real value for customers a service must have **utility, be fit for purpose,** and have **warranty, be fit for use.**
 
+**Utility** refers to the value offered by a service to support customer's performance on a task, or remove or reduce the effect of any constraints on the task. There are two ways to increase utility. The first is to improve performance. You can improve performance by improving the skills of a staff for example, providing the latest and best technology, and encouraging creativity and innovation. The second method is to relax or remove constraints on performance. Anything that limits the ability to provide service is a constraint. A poor work environment, obsolete computers, or a bureaucratic administrative system are some of the things that can constrain performance and limit utility. On its own, either method can increase utility.
+
+**Warranty** refers to an assurance or guarantee that the service will meet its agreed requirements. Warranty deals with the four characteristics describing how the service is delivered to customers. All the four characteristics must be present to provide warranty. First, a **service must be available when it's required**. Second, **a service must be provided at the right capacity or the right level**. Third, **a service must have continuity**. An organization must consistently and continuously provide good service to maintain its reputation. Fourth, **the service must provide security**. This means it must not involve risk to the customer. If risk is unavoidable, the service should then at least minimize this risk.
+
 
 == ITIL Service Lifecycle
 
