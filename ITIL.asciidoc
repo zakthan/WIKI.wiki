@@ -56,3 +56,6 @@ In summary, each stage of the ITIL® Service Lifecycle provides value to the bus
 *  CSI stage can provide tangible value shown through improvements, benefits, return on investment, and value on investment.
 
 
+= ITIL Service Strategy Concepts
+
+
