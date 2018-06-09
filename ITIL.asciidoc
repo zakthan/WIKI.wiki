@@ -78,3 +78,43 @@ In summary, it is imperative that service providers know their customers' needs 
 
 In summary, one of the ways service providers add value to goods and services is through the use of assets. There are two main types of assets, resources and capabilities. Resource assets include information, infrastructure, applications and financial capital. While capability assets include management, organization, process, and knowledge.
 
+== Service Automation Advantages
+
+In summary, advantages of service automation include adjusting capacity to demand, handling capacity with fewer restrictions, providing a basis for measuring and improving service processes, enabling complex processes, and providing a means for capturing knowledge.
+
+== Services Automation Guidelines
+
+In summary, to implement service automation successfully, you need to simplify service processes before automating them. Clarify the needed flow of activities. Minimize users' contact with underlying processes. And exercise caution before automating complex tasks and interactions.
+
+== Strategy Management Objectives
+
+In summary, the objectives of the strategy management process are to ensure opportunities are recognized, identify and minimize constraints. Agree on the service provider's vision and mission, define which services to deliver, ensure all relevant stakeholders are kept updated. Translate strategic plans and manage strategy changes.
+
+== Strategy Management Benefits
+
+In summary, strategy management has many benefits. It ensures resources, capabilities, and investments, are matched to objectives. Ensures that stakeholders are represented, and it ensures service providers offer the appropriate set of services. It can also result in cost savings, increased investment in valuable projects, and help organizations shift investment priorities, as required.
+
+== Strategy Management Strategic Assessment Stage
+
+In summary, the strategic assessment stage includes five key activities. Analyze internal factors, analyze external factors, define market spaces, identify strategic industry factors, and establish objectives.
+
+== Strategy Management Strategic Generation Stage
+
+In summary, there are four key activities you perform in the strategic generation stage of the strategy management process. The activities are determine perspective, form a position, craft a plan, and adopt patterns of action.
+
+== Strategy Management Strategic Execution Stage
+
+In summary, the strategy execution stage of the strategy management process includes four key activities. They are formalized service management, align assets with customer outcomes, optimize critical success factors and prioritize investments.
+
+== Strategy Management Measurement and Evaluation Stage
+
+In summary, the fourth stage of the strategy management process is measurement and evaluation. This stage includes two key activities, continual service improvement, and expansion and growth.
+
+== Strategy Management Challenges and Risks
+
+In summary, for strategy management to be successful several potential challenges must be overcome including the possibility of conducting strategy management for IT services at the wrong level in the organization. A lack of accurate information about the external environment. A lack of support from stakeholders. A lack of appropriate tools, and knowledge about how to use them. A lack of appropriate document control mechanisms and procedures. And failure to match operational targets to strategic objectives.
+
+
+
+
+
