@@ -458,6 +458,13 @@ different levels of business activity. See also user profile.
 requirements through each stage of its lifecycle. A service design package is
 produced for each new IT service, major change or IT service retirement. 
 
+== underpinning contract (UC) 
+
+(ITIL Service Design) A contract between an IT service provider and a third party. The
+third party provides goods or services that support delivery of an IT service to a
+customer. The underpinning contract defines targets and responsibilities that are required
+to meet agreed service level targets in one or more service level agreements. 
+
 == user profile (UP) 
 
 (ITIL Service Strategy) A pattern of user demand for IT services. Each user profile
