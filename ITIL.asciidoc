@@ -263,5 +263,31 @@ In summary, service design is comprised of several processes, including:
 * IT Service Continuity Management
 * Design Coordination.
 
+== Introduction to the Service Level Management Process
+
+In summary, the purpose of SLM is to ensure that an agreed level of service is provided for all services. The objectives of SLM include:
+
+* managing the level of IT services provided
+* improving relationships
+* ensuring measurable targets are met
+* improving customer satisfaction
+* ensuring customers have clear expectations
+* and ensuring that service improvements are implemented.
+
+== SLM: Negotiating Phase
+
+In summary, key activities in the negotiating phase of the SLM process are designing an appropriate SLA structure, producing SLRs, developing trust with customers, selecting appropriate types of SLAs to use, and defining customer service requirements.
+
+== SLM: Monitoring and Reporting Phases
+
+In summary, the monitoring phase of the SLM process involves monitoring service performance against SLAs and collating, measuring, and improving customer satisfaction. The reporting phase of the SLM process involves producing service reports and logging and managing complaints and compliments in coordination with BRM.
+
+== SLM: Reviewing Phase
+
+In summary, the reviewing phase of the SLM process involves reviewing and revising underpinning agreements, conducting service reviews, and implementing improvements.
+
+
+
+
 
 
