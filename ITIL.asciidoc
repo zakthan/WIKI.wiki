@@ -248,6 +248,20 @@ The maturity of a process determines which of these metrics must be emphasized.
 
 
 
+= ITIL Service Design Processes
+
+== Overview of Service Design Processes
+
+In summary, service design is comprised of several processes, including:
+
+* Service Level Management, SLM.
+* Service Catalog Management
+* Availability Management
+* Capacity Management
+* Supplier Management
+* Information Security Management
+* IT Service Continuity Management
+* Design Coordination.
 
 
 
