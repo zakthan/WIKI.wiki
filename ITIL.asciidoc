@@ -246,8 +246,6 @@ The maturity of a process determines which of these metrics must be emphasized.
 * Allow complete and accurate information to be available. 
 * Helps ensure that the overall picture of a service performance is informative.
 
-
-
 = ITIL Service Design Processes
 
 == Overview of Service Design Processes
@@ -298,7 +296,7 @@ In summary, all design coordination activities fall in to one of two categories.
 
 In summary, challenges of the design coordination process include maintaining consistent quality, appropriate resource allocations and balancing bureaucracy and autonomy. Risks to the process are a lack of skills and knowledge, reluctant business involvement, inadequate direction and strategy, insufficient information, poorly defined requirements, poor communication or involvement by project managers or stakeholders, a lack of input into the process, and poor designs.
 
-= Service Catalog Management
+== Service Catalog Management
 
 In summary, the main purpose of the Service Catalog Management Process is to produce and maintain the service catalog. Key characteristics of the service catalog are that it provides a customer-facing view of services offered, establishes value that potential IT service providers can provide customers. Consists of either matrix, table, or spreadsheets, contains details of all live services and services transitioning to live, and is comprised of two aspects, the business catalog and the technical service catalog.
 
