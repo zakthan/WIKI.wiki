@@ -316,5 +316,23 @@ The second aspect of service is **reliability**. Reliability of a service can be
 
 The third aspect of service is **maintainability**. The maintainability of a service is usually measured in Mean Time to Restore Service, MTRS. You calculate the MTRS for a service by dividing the total downtime in hours by the number of service breaks, so the antivirus service had 4 hours downtime and 4 breaks. To calculate the maintainability of this service, you divide 4 by 4, giving a maintainability value of 1 hour.
 
+== The Service Catalog and Availability Manager Roles
 
+In summary, the responsibilities of the service catalog manager are to ensure services are recorded. Ensure accurate and current information in the service catalog. Ensure information aligns with service portfolio. And protect and back up service catalog information.
+
+== Capacity Management
+
+n summary, capacity management is the process that includes planning and scheduling IT processes to provide a level of performance that aligns with business needs. This process depends on balancing cost against resources needed and supply against demand. Capacity management consists of three subprocesses. Business capacity management, service capacity management, and component capacity management.
+
+== Supplier Management
+
+In summary, supplier management is the process that includes insuring that suppliers meet the terms, conditions, and targets of contracts, and that the greatest value for money is attained from suppliers and contracts. Supplier management activities are supported by the information recorded in the SCD (supplier contract database). The SCD should include all current supplier and contract details, as well as details of the type of service or product provided by each supplier.
+
+== Information Security Management
+
+In summary, an effective ISM process and framework should include the following components. An information security policy. An information security management system, ISMS. A comprehensive security strategy aligning to business objectives, strategies and plans. An effective security organizational structure. Controls to support the information security policy. Monitoring processes. A communications strategy and a security training plan.
+
+== IT Service Continuity Management
+
+In summary, the IT Service Continuity Management, ITSCM, process supports the overall Business Continuity Management process by ensuring that the required IT technical and service facilities can recommence within required business time scales. The four stages of the ITSCM process are initiation, setting requirements and strategy, implementation, and ongoing operation.
 
