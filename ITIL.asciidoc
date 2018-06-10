@@ -415,6 +415,15 @@ In summary, challenges associated with the change evaluation process include sta
 
 = Itil Terms
 
+== business impact analysis (BIA)
+
+(ITIL Service Strategy) Business impact analysis is the activity in business continuity
+management that identifies vital business functions and their dependencies. These
+dependencies may include suppliers, people, other business processes, IT services etc.
+Business impact analysis defines the recovery requirements for IT services. These
+requirements include recovery time objectives, recovery point objectives and
+minimum service level targets for each IT service. 
+
 == demand management
 
 (ITIL Service Design) (ITIL Service Strategy)
