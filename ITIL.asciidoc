@@ -426,6 +426,17 @@ activity and user profiles, while at a tactical level, it can involve the use of
 charging to encourage customers to use IT services at less busy times, or require short term
 activities to respond to unexpected demand or the failure of a configuration item.
 
+== operational level agreement (OLA) 
+
+(ITIL Continual Service Improvement) (ITIL Service Design) An agreement between an
+IT service provider and another part of the same organization. It supports the IT service
+provider’s delivery of IT services to customers and defines the goods or services
+to be provided and the responsibilities of both parties. For example, there could be an
+operational level agreement:
+
+*  Between the IT service provider and a procurement department to obtain hardware in agreed times 
+*  Between the service desk and a support group to provide incident resolution in agreed times. 
+
 == pattern of business activity (PBA)
 
 (ITIL Service Strategy) A workload profile of one or more business activities. Patterns of
