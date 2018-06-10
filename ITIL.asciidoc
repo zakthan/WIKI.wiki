@@ -334,3 +334,94 @@ In summary, an effective ISM process and framework should include the following 
 
 In summary, the IT Service Continuity Management, ITSCM, process supports the overall Business Continuity Management process by ensuring that the required IT technical and service facilities can recommence within required business time scales. The four stages of the ITSCM process are initiation, setting requirements and strategy, implementation, and ongoing operation.
 
+= ITIL Service Transition Concepts and Processes
+
+== Service Transition Scope
+
+In summary, service transition is a stage in the ITIL that helps ensure new or modified services meet the business expectations documented in the service strategy and service design stages of the lifecycle.
+
+== Service Transition Policies
+
+In summary, organizations should create their own policies based on their needs. However, they can use any of the 14 policies suggested by ITIL to guide their implementation of the service transition stage.
+
+The first policy outlined by ITIL for service transition is to define and implement a formal policy for service transition.
+
+Another policy is that all service changes should be managed through the service transition stage, with the exception of standard changes that follow procedures defined during the stage. 
+
+Another policy is that reuse should be maximized whenever possible.
+
+Another policy suggested by ITIL® is to align service transition plans with business needs to maximize the value of the change.
+
+Other policies include, establishing and maintaining relationships with stakeholders throughout service transition to set expectations about the new or changed IT service. 
+
+Finally, other recommended service transition policies include, anticipating and managing course corrections, proactively manage resources across service transition, ensure early involvement in the service lifecycle, and provide assurance of the quality of the new or changed service.
+
+== Release and Deployment Management Purpose
+
+In summary, the scope of the release and deployment management process includes managing all of the processes, systems, and functions required for release and deployment, as well as all CIs. It does not include managing testing activities or authorizing changes.
+
+== Release and Deployment Management Phases
+
+In summary, the release and deployment management process includes four stages, release and deployment planning, release build and test, deployment, and review and close.
+
+== Knowledge Management Process Purpose
+
+In summary, the purpose of a knowledge management process is to improve decision-making, increase efficiency, and ensure that knowledge is gathered, stored, and shared via a well-managed SKMS (service knowledge management system)
+
+== The DIKW Structure
+
+In summary, the Data-to-Information-to Knowledge-to-Wisdom, DIKW, is a structure that can help you understand and implement effective knowledge management processes.
+
+== The SACM Process
+
+In summary, the SACM process ensures that the assets required to deliver IT services are properly controlled. And that accurate and reliable information about those assets is available when and where it's needed. SACM's scope includes management of the complete life cycle of every CI.
+
+== The Transition Planning and Support Process
+
+In summary, the transition planning and support process provides overall planning and coordinates the required resources. This doesn't include creating detailed plans, but rather, guiding changes, maintaining policies, and coordinating activities.
+
+== The Service Validation and Testing Process
+
+In summary, the service validation and testing process provides quality assurance by testing and validating service design, releases and deployment. Its role is to ensure that a new or changed IT service is fit for purpose and fit for use.
+
+== Change Management Process Scope
+
+In summary, the scope of change management includes changes to all architecture, processes, tools, metrics, documentation, as well as changes to IT services and other CIs. The goals of change management are to maximize value, align services, optimize risk and control and document changes.
+
+== Service Change Types
+
+In summary, documentation associated with the change process includes change proposals, RFC's and change records. Changes may fall under three basic types that influence how the change is managed. These change types are standard change, normal change, and emergency change.
+
+== Change Management Interfaces
+
+In summary, change management interfaces closely with several other processes. These include transition planning and support, release and deployment management, supplier management, business change processes, change evaluation, stakeholder change management, sourcing and partnering, and service management.
+
+== The Normal Change Lifecycle
+
+In summary, ITIL defines an eight step process for the normal change lifecycle. It begins with creating an RFC, which is then reviewed. The proposed change is assessed and evaluated, and then the build and test is authorized and coordinated. Next, deployment of the change is authorized and then coordinated. Finally, the change is reviewed and the relevant change record is closed.
+
+== The Emergency Change Lifecycle
+
+In summary, if emergency changes had to be implemented, authentication, testing, review, and documentation activities may differ from those of a normal change lifecycle. This is due to the need for rapid responses in emergency situations.
+
+== Change Evaluation Process Purpose
+
+In summary, the change evaluation process aims to set stakeholder expectations, evaluate the effects of a proposed change, and provide high quality outputs.
+
+== Change Evaluation Process Challenges
+
+In summary, challenges associated with the change evaluation process include standardizing evaluation measures and methods, balancing risks, understanding stakeholder perspectives, and communicating risks effectively within an organization.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
