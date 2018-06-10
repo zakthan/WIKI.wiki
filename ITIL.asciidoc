@@ -286,8 +286,35 @@ In summary, the monitoring phase of the SLM process involves monitoring service 
 
 In summary, the reviewing phase of the SLM process involves reviewing and revising underpinning agreements, conducting service reviews, and implementing improvements.
 
+== Design Coordination Process Scope
 
+In summary, the scope of the design coordination process includes coordinating all transitioning design activities, assisting and supporting projects and changes. Maintaining activity policies, guidelines, budgets, models, resources. Coordinating, prioritizing, scheduling resources for service design. Planning and forecasting future service design resources. Reviewing service design activity and process performance. Addressing utility and warranty requirements for service design stage activities. And producing SDPs.
 
+== Design Coordination Process Activities
+
+In summary, all design coordination activities fall in to one of two categories. The first category relates to the **overall service design stage**. The activities that fall into this category include defining and maintaining policies and methods, planning design resources and capabilities, coordinating design activities, managing design risks and issues, and improving service design. The second category relates to **individual design activities**. These activities include planning individual designs, coordinating individual designs, monitoring individual designs and reviewing designs.
+
+== Design Coordination Process Challenges and Risks
+
+In summary, challenges of the design coordination process include maintaining consistent quality, appropriate resource allocations and balancing bureaucracy and autonomy. Risks to the process are a lack of skills and knowledge, reluctant business involvement, inadequate direction and strategy, insufficient information, poorly defined requirements, poor communication or involvement by project managers or stakeholders, a lack of input into the process, and poor designs.
+
+= Service Catalog Management
+
+In summary, the main purpose of the Service Catalog Management Process is to produce and maintain the service catalog. Key characteristics of the service catalog are that it provides a customer-facing view of services offered, establishes value that potential IT service providers can provide customers. Consists of either matrix, table, or spreadsheets, contains details of all live services and services transitioning to live, and is comprised of two aspects, the business catalog and the technical service catalog.
+
+== Availability Management
+
+In summary, the Availability Management Process aims to ensure that all services meet their agreed availability targets. This process relies on the measurement of the:
+
+* availability
+* reliability
+* maintenability of each service.
+
+**Service availability** is usually measured as a percentage. To measure the availability of a service, you can subtract the amount of downtime from the agreed service time, AST, divide the result by the AST, and then multiply this number by 100 to obtain a percentage. 
+
+The second aspect of service is **reliability**. Reliability of a service can be measured in either Mean Time Between Service Incidents, MTBSI, or Mean Time Between Failures, MTBF. **To calculate the reliability of a service in MTBSI you divide the available time in hours by the number of breaks in service availability**. For example, your organization's antivirus software has 8,760 hours of time available. A total of four breaks have occurred. So to calculate the reliability of this service in MTBSI, you divide 8,760 by 4. This gives you a reliability of 2,190 hours MTBSI. **To calculate the reliability of a service in MTBF, you subtract the total downtime in hours from the available time in hours, and divide the result by the number of breaks**. Say the antivirus service had 4 hours downtime within the available time of 8,760 hours and a total of 4 breaks. To calculate the reliability of the antivirus service in MTBF, you subtract 4 from 8,760, and divide the result by 4. This gives the service a reliability of 2,189 hours MTBF.
+
+The third aspect of service is **maintainability**. The maintainability of a service is usually measured in Mean Time to Restore Service, MTRS. You calculate the MTRS for a service by dividing the total downtime in hours by the number of service breaks, so the antivirus service had 4 hours downtime and 4 breaks. To calculate the maintainability of this service, you divide 4 by 4, giving a maintainability value of 1 hour.
 
 
 
