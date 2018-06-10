@@ -413,6 +413,29 @@ In summary, the change evaluation process aims to set stakeholder expectations, 
 In summary, challenges associated with the change evaluation process include standardizing evaluation measures and methods, balancing risks, understanding stakeholder perspectives, and communicating risks effectively within an organization.
 
 
+= Itil Terms
+
+== demand management
+
+(ITIL Service Design) (ITIL Service Strategy)
+
+The process responsible for understanding,anticipating and influencing customer demand for services.
+Demand management works with capacity management to ensure that the service provider has sufficient
+capacity to meet the required demand. At a strategic level, demand management can involve analysis of patterns of business
+activity and user profiles, while at a tactical level, it can involve the use of differential
+charging to encourage customers to use IT services at less busy times, or require short term
+activities to respond to unexpected demand or the failure of a configuration item.
+
+== pattern of business activity (PBA)
+
+(ITIL Service Strategy) A workload profile of one or more business activities. Patterns of
+business activity are used to help the IT service provider understand and plan for
+different levels of business activity. See also user profile. 
+
+== user profile (UP) 
+
+(ITIL Service Strategy) A pattern of user demand for IT services. Each user profile
+includes one or more patterns of business activity. 
 
 
 
