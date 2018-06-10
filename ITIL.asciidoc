@@ -432,6 +432,12 @@ activities to respond to unexpected demand or the failure of a configuration ite
 business activity are used to help the IT service provider understand and plan for
 different levels of business activity. See also user profile. 
 
+== service design package (SDP) 
+
+(ITIL Service Design) Document(s) defining all aspects of an IT service and its
+requirements through each stage of its lifecycle. A service design package is
+produced for each new IT service, major change or IT service retirement. 
+
 == user profile (UP) 
 
 (ITIL Service Strategy) A pattern of user demand for IT services. Each user profile
