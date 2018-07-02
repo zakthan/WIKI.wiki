@@ -44,6 +44,13 @@ https://access.redhat.com/solutions/973783
 
 Code originally from http://www.devdaily.com/blog/post/java/simple-https-example
 
-java -Djavax.net.debug=ssl:handshake:verbose:keymanager:trustmanager -Djava.security.debug=access:stack  JavaHttpsClient https://example.com:port 1
+Only ssl: 
+
+java -Djavax.net.debug=ssl\:handshake\:verbose:keymanager:trustmanager -Djava.security.debug=access:stack  JavaHttpsClient https://example.com:port 1
+
+Debug all:
+
+java -Djavax.net.debug=all -Djava.security.debug=access:stack  JavaHttpsClient https://example.com:port 1
+
 
 Notes: If you get any errors recompile java (javac program.java and set classpath -cp .)
