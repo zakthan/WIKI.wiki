@@ -38,3 +38,12 @@ A value of -1 indicates "cache forever". The default behavior is to cache foreve
 [Networking JAVA Properties](https://docs.oracle.com/javase/7/docs/technotes/guides/net/properties.html)
 
 
+= Enabling SSL debugging in a standalone Java program
+
+https://access.redhat.com/solutions/973783
+
+Code originally from http://www.devdaily.com/blog/post/java/simple-https-example
+
+java -Djavax.net.debug=ssl:handshake:verbose:keymanager:trustmanager -Djava.security.debug=access:stack  JavaHttpsClient https://example.com:port 1
+
+Notes: If you get any errors recompile java (javac program.java and set classpath -cp .)
