@@ -12,6 +12,10 @@ tcpdump -i any tcp portrange 1521-1571
 
 = Use TCPDUMP to Monitor HTTP Traffic
 
+https://sites.google.com/site/jimmyxu101/testing/use-tcpdump-to-monitor-http-traffic
+
+
+
 1. To monitor HTTP traffic including request and response headers and message body:
 
 tcpdump -A -s 0 'tcp port 80 and (((ip[2:2] - ((ip[0]&0xf)<<2)) - ((tcp[12]&0xf0)>>2)) != 0)'
