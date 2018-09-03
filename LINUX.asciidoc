@@ -12,3 +12,7 @@ server.pem file will be saved on same location
 
 = Remove the private key password using openssl
 openssl rsa -in [file1.key] -out [file2.key]
+
+= Create system user
+useradd -r <user>
+
