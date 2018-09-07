@@ -8,21 +8,20 @@
 **The file system deployer**
 
 
-A Comparison of domain.xml and host.xml
+* A Comparison of domain.xml and host.xml
 Both domain.xml and host.xml use a range of XML tags to specify their configuration options. Some of these tags appear in both files. The following table describes which tags appear in which file.-
 
-Table 4.2. domain.xml or host.xml
-
 Configuration Name	domain.xml	host.xml
-<extensions>	x	x
-<system-properties>	x	x
-<paths>	x	x
-<management>	x	x
-<profiles>	x	x
-<interfaces>	x	x
-<domain-controller>	 	x
-<jvms>	 	x
-<servers>	 	x
-<socket-binding-groups>	x	 
-<server-groups>	x	 
-<deployments>	x	 
+extensions 	              x	x
+system-properties	      x	x
+paths	                      x	x
+management	              x	x
+profiles                      x	x
+interfaces	              x	x
+domain-controller	 	x
+jvms	 	                x
+servers	 	                x
+socket-binding-groups	      x	 
+server-groups	              x	 
+deployments	              x	 
+
