@@ -37,3 +37,5 @@ server-groups	              D
 
 deployments	              D	 
 
+The settings in host.xml are combined with the settings in domain.xml to configure the host controller. **If the same setting appears in both files, the value in host.xml takes precedence.**
+
