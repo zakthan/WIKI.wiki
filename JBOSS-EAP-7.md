@@ -13,27 +13,27 @@ Both domain.xml and host.xml use a range of XML tags to specify their configurat
 
 Configuration Name	domain.xml	host.xml
 
-extensions 	              x	x
+extensions 	              D	H
 
-system-properties	      x	x
+system-properties	      D	H
 
-paths	                      x	x
+paths	                      D	H
 
-management	              x	x
+management	              D	H
 
-profiles                      x	x
+profiles                      D	H
 
-interfaces	              x	x
+interfaces	              D	H
 
-domain-controller	 	x
+domain-controller	 	H
 
-jvms	 	                x
+jvms	 	                H
 
-servers	 	                x
+servers	 	                H
 
-socket-binding-groups	      x	 
+socket-binding-groups	      D	 
 
-server-groups	              x	 
+server-groups	              D	 
 
-deployments	              x	 
+deployments	              D	 
 
