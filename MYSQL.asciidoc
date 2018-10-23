@@ -24,3 +24,9 @@ sudo service mysql start
 CREATE USER 'newuser'@'localhost' IDENTIFIED BY 'password';
 
 GRANT ALL PRIVILEGES ON * . * TO 'newuser'@'localhost';
+
+= Create / Drop Database
+
+create database dbname;
+
+drop database dbname;
