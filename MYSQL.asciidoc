@@ -18,3 +18,9 @@ EXIT;
 sudo mysqladmin -S /var/run/mysqld/mysqld.sock shutdown
 * Start the MySQL service normally.
 sudo service mysql start
+
+= How to Create a New User and grant privileges
+
+CREATE USER 'newuser'@'localhost' IDENTIFIED BY 'password';
+
+GRANT ALL PRIVILEGES ON * . * TO 'newuser'@'localhost';
