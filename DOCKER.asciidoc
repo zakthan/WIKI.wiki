@@ -11,4 +11,10 @@
                       
                   https://docs.docker.com/machine/install-machine/               
                   https://docs.docker.com/compose/install/
+= DOCKER COMMANDS
+
+* Run build with --no-cache=true in order not to use cache
+
+* Running  a Dockerfile with RUN commands can lead to mistakes (ie RUN apt-get update from cache could lead to a container with old repos)
+
 
