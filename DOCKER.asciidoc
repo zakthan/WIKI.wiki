@@ -17,4 +17,8 @@
 
 * Running  a Dockerfile with RUN commands can lead to mistakes (eg RUN apt-get update from cache could lead to a container with old repos)
 
+* docker run **--link** list ( Creates a secure tunnel between the containers that doesn't need to expose any ports externally)
+
+
+
 
