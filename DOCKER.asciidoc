@@ -15,6 +15,6 @@
 
 * Run build with --no-cache=true in order not to use cache
 
-* Running  a Dockerfile with RUN commands can lead to mistakes (ie RUN apt-get update from cache could lead to a container with old repos)
+* Running  a Dockerfile with RUN commands can lead to mistakes (eg RUN apt-get update from cache could lead to a container with old repos)
 
 
