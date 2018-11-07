@@ -24,8 +24,8 @@ kubectl label pods <pod name> healthy=fasle
  
 kubectl run <name> —image=image
 
-kubectl run hazelcast --image=hazelcast/hazelcast --port=5701
+kubectl run httpd --image=httpd --port=5701
 
-# the hazelcast docker image has been moved to hazelcast/hazelcast (https://hub.docker.com/r/hazelcast/hazelcast
+
  
 kubectl describe pod
