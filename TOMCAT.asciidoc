@@ -15,15 +15,30 @@ sudo chown tomcat7 /etc/authbind/byport/80
 https://stackoverflow.com/questions/20190464/howto-setup-tomcat-serving-two-ssl-certificates-using-sni[HowTo setup Tomcat serving two SSL Certificates using SNI?]
 
 <Connector port="443" protocol="org.apache.coyote.http11.Http11NioProtocol"
-               maxThreads="150" SSLEnabled="true" defaultSSLHostConfigName="domain1">
-        <SSLHostConfig hostName="domain1" >
-            <Certificate certificateKeystoreFile="conf/domain1-keystore.jks" certificateKeystorePassword="dom1keystorepwd"
-                        certificateKeyPassword="dom1keypwd"
+
+               maxThreads="150" SSLEnabled="true" defaultSSLHostConfigName="wms.bluesky-world.ie">
+
+        <SSLHostConfig hostName="wms.bluesky-world.ie" >
+
+            <Certificate certificateKeystoreFile="conf/wms.bluesky-world.ie.keystore" 
+certificateKeystorePassword="changeit"
+
+                        certificateKeyPassword="changeit"
+
                          type="RSA" />
+
         </SSLHostConfig>
-        <SSLHostConfig hostName="domain2" >
-            <Certificate certificateKeystoreFile="conf/domain2-keystore.jks" certificateKeystorePassword="dom2keystorepwd"
-                        certificateKeyPassword="dom2keypwd"
-                         type="RSA" />
+
+        <SSLHostConfig hostName="wms.bluesky-world.com" >
+
+            <Certificate certificateKeystoreFile="conf/wms.bluesky-world.ie.keystore" 
+
+certificateKeystorePassword="changeit"
+
+                        certificateKeyPassword="changeit"
+
+                         type="RSA" certificateKeyAlias="wms.bluesky-world.com"/>
+
         </SSLHostConfig>
+
     </Connector>
