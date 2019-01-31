@@ -1,3 +1,18 @@
+= Troubleshooting
+
+* Thread dumps
+
+* Kernel stack traces: find /proc/PID/task -name stack -print -exec cat {} \;
+
+* Strace to the process: strace -fFTxtt -o strace.$pid.out -p$pid
+
+* Heap dump
+
+* Safepoints : -XX:+PrintSafepointStatistics  -XX:PrintSafepointStatisticsCount=1
+
+* Garbage collections:  -XX:+PrintGCDetails -XX:+PrintGCApplicationStoppedTime -XX:+PrintGCApplicationConcurrentTime
+
+
 = Gc logging 
 
 Xloggc:<filename>	Log GC verbose output to specified file. The verbose output is controlled by the normal verbose GC flags.
