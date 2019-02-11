@@ -1,8 +1,8 @@
 = Basic Kubectl Commands
 
-* Use "**kubectl api-resources**" for a complete list of supported resources.
+* **kubectl api-resources** for a complete list of supported resources.
 
-* Describe the fields associated with each supported API resource **kubectl explain <resource>**
+*  **kubectl explain <resource>** Describe the fields associated with each supported API resource
 
 
 
