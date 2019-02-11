@@ -2,6 +2,7 @@
 
 Use "**kubectl api-resources**" for a complete list of supported resources.
 
+
 **Commands**
 
 kubectl get pods
