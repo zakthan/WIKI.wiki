@@ -1,5 +1,5 @@
-
 = Basic Kubectl Commands
+
 Use "**kubectl api-resources**" for a complete list of supported resources.
 
 **Commands**
