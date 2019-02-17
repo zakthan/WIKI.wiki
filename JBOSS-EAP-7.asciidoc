@@ -7,8 +7,26 @@
 
 **The file system deployer**
 
+= Logging per deployment and custom logging dir
 
-* A Comparison of domain.xml and host.xml
+== Define custom logging dir
+
+startup parameter for standlaone server log dir: -Djboss.server.log.dir="/stage/jbpm-console/work/log"
+
+== Logging per deployment
+
+batch
+
+     cd /subsystem=logging
+
+    ./size-rotating-file-handler=FILE_BY_SIZE_ROTATING:add(name=FILE_BY_SIZE_ROTATING,level=INFO,formatter="%d{HH:mm:ss,SSS} %-5p [%c] (%t) %s%E%n",max-backup-index=3,rotate-size=1024,file={path=production-server.log,relative-to=jboss.server.log.dir})
+    ./logger=com.jboss.logtest:add(category=com.jboss.logtest,level=INFO,handlers=["FILE_BY_SIZE_ROTATING"])
+
+    run-batch
+
+* Note:**com.jboss.logtest** is the Java package where the source code of the app will be deployed
+
+= A Comparison of domain.xml and host.xml
 Both domain.xml and host.xml use a range of XML tags to specify their configuration options. Some of these tags appear in both files. The following table describes which tags appear in which file.-
 
 Configuration Name	domain.xml	host.xml
@@ -38,4 +56,6 @@ server-groups	              D
 deployments	              D	 
 
 The settings in host.xml are combined with the settings in domain.xml to configure the host controller. **If the same setting appears in both files, the value in host.xml takes precedence.**
+
+
 
