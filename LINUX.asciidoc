@@ -21,3 +21,6 @@ System users will be created with no aging information in /etc/shadow, and their
 
 Note that useradd will not create a home directory for such an user, regardless of the default setting in /etc/login.defs (CREATE_HOME). You have to specify the -m options if you want a home directory for a system account to be created.
 
+= Sort processes by swap space used
+
+for file in /proc/*/status ; do awk '/VmSwap|Name/{printf " "$2 " " $3}END{ print ""}' $file; done | sort -k 2 -n -r | less
