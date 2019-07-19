@@ -89,9 +89,14 @@ Copy
 In above environment, JVM allocated following default values :
 
 Java heap size
+
 InitialHeapSize = 64781184 bytes (61.7M) and MaxHeapSize = 1038090240 bytes (990M).
+
 PermGen Size
+
 PermSize = 21757952 bytes (20.75M), MaxPermSize = 174063616 bytes (166M)
+
 Thread Stack Size
+
 ThreadStackSize = 1024 kilobytes (1M)
 
