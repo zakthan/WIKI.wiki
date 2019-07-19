@@ -69,3 +69,29 @@ java -Djavax.net.debug=all -Djava.security.debug=access:stack  JavaHttpsClient h
 
 
 Notes: If you get any errors recompile java (javac program.java and set classpath -cp .)
+
+= Find out your Java heap memory size
+
+https://www.mkyong.com/java/find-out-your-java-heap-memory-size/[web page]
+
+
+java -XX:+PrintFlagsFinal -version | grep -iE 'HeapSize|PermSize|ThreadStackSize'
+            
+    uintx InitialHeapSize                          := 64781184        {product}   
+    uintx MaxHeapSize                              := 1038090240      {product} 
+    uintx PermSize                                  = 21757952        {pd product}
+    uintx MaxPermSize                               = 174063616       {pd product}
+     intx ThreadStackSize                           = 1024            {pd product}          
+java version "1.7.0_51"
+OpenJDK Runtime Environment (IcedTea 2.4.4) (7u51-2.4.4-0ubuntu0.13.10.1)
+OpenJDK 64-Bit Server VM (build 24.45-b08, mixed mode)
+Copy
+In above environment, JVM allocated following default values :
+
+Java heap size
+InitialHeapSize = 64781184 bytes (61.7M) and MaxHeapSize = 1038090240 bytes (990M).
+PermGen Size
+PermSize = 21757952 bytes (20.75M), MaxPermSize = 174063616 bytes (166M)
+Thread Stack Size
+ThreadStackSize = 1024 kilobytes (1M)
+
