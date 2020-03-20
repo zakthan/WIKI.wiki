@@ -43,6 +43,8 @@ Everything else is regional. Exception: Subnets were originally designed to be s
 
 ## 1.4 Apply IAM, governance, and security best practices
 
+[Best Practices for IAM in OCI](https://www.oracle.com/a/ocom/docs/best-practices-for-iam-on-oci.pdf)
+
 **Audit, encryption**
 
 
