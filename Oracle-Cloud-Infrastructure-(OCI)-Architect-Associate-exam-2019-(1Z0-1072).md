@@ -2,6 +2,8 @@
 
 [Introduction to OCI Identity and Access Management](https://www.youtube.com/watch?v=DOx1bkCBu68)
 
+[Example Scenario](https://docs.cloud.oracle.com/en-us/iaas/Content/Identity/Concepts/overview.htm#four)
+
 ## 1.1 Apply core Identity and Access Management components
 
 **Users**
@@ -37,10 +39,10 @@ Everything else is regional. Exception: Subnets were originally designed to be s
 
 ## 1.3 Design federation with various identity providers
 
-ADFS, IDCS, SAML
+**ADFS, IDCS, SAML**
 
 ## 1.4 Apply IAM, governance, and security best practices
 
-Audit, encryption
+**Audit, encryption**
 
 
