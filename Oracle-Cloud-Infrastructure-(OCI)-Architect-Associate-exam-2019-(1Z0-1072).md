@@ -1,8 +1,14 @@
+# Exam Preparation
+
+[Foundation Training (Level 100)](https://www.oracle.com/cloud/iaas/training/foundation.html)
+
 # 1. Identity and Access Management (IAM)
 
 [Introduction to OCI Identity and Access Management](https://www.youtube.com/watch?v=DOx1bkCBu68)
 
 [Example Scenario](https://docs.cloud.oracle.com/en-us/iaas/Content/Identity/Concepts/overview.htm#four)
+
+[IAM Level 100](https://www.youtube.com/playlist?list=PLKCk3OyNwIzuuA-wq2rVuxUE13rPTvzQZ)
 
 ## 1.1 Apply core Identity and Access Management components
 
