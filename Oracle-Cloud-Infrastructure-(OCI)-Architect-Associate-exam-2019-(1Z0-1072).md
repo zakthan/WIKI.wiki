@@ -15,7 +15,7 @@ The IAM service feature that enables instances to be authorized actors (or princ
 
 **Dynamic groups**
 
-
+Dynamic groups allow you to group Oracle Cloud Infrastructure instances as principal actors, similar to user groups. You can then create policies to permit instances in these groups to make API calls against Oracle Cloud Infrastructure services. Membership in the group is determined by a set of criteria you define, called matching rules.
 
 ## 1.2 Explain resource locations
 
