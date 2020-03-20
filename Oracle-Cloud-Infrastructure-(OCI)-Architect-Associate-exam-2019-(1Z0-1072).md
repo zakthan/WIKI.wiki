@@ -2,9 +2,9 @@
 
 ## 1.1 Apply core Identity and Access Management components
 
-**Users **
+**Users**
 
-**Groups **
+**Groups**
 
 **Policies**
 
