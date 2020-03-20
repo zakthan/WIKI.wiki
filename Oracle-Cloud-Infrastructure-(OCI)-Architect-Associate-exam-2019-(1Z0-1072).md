@@ -23,7 +23,17 @@ Dynamic groups allow you to group Oracle Cloud Infrastructure instances as princ
 
 ## 1.2 Explain resource locations
 
-IAM resource component
+**IAM resource component**
+
+[Regions and Availability Domains](https://docs.cloud.oracle.com/en-us/iaas/Content/General/Concepts/regions.htm)
+
+In general:
+
+IAM resources are global.
+
+DB Systems, instances, and volumes are specific to an availability domain. 
+
+Everything else is regional. Exception: Subnets were originally designed to be specific to an availability domain. Now, you can create regional subnets, which are what Oracle recommends.
 
 ## 1.3 Design federation with various identity providers
 
