@@ -1,6 +1,6 @@
 # 1. Identity and Access Management (IAM)
 
-[Introduction to OCI Identity and Access Management](https://www.youtube.com/watch?v=DOx1bkCBu68)https://www.youtube.com/watch?v=DOx1bkCBu68
+[Introduction to OCI Identity and Access Management](https://www.youtube.com/watch?v=DOx1bkCBu68)
 
 ## 1.1 Apply core Identity and Access Management components
 
