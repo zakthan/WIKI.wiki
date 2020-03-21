@@ -10,11 +10,16 @@
 
 [IAM Level 100](https://www.youtube.com/playlist?list=PLKCk3OyNwIzuuA-wq2rVuxUE13rPTvzQZ)
 
+[Pdf Guide](https://www.oracle.com/a/ocom/docs/cloud/identity-access-management-100.pdf)
+
 **Principals**– IAM users and Instance Principals
+
 **Authentication** - IAM service authenticates a Principal by
 * User name, Password
 * API Signing Key
 * Auth Tokens (do not expire)
+
+**Authorization** - define specific privileges in policies and associating them with principals
 
 ## 1.1 Apply core Identity and Access Management components
 
