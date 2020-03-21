@@ -10,8 +10,7 @@
 
 [IAM Level 100](https://www.youtube.com/playlist?list=PLKCk3OyNwIzuuA-wq2rVuxUE13rPTvzQZ)
 
-**Principals **– IAM users and Instance Principals
-
+**Principals**– IAM users and Instance Principals
 **Authentication** - IAM service authenticates a Principal by
 * User name, Password
 * API Signing Key
