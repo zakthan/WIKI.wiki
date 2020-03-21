@@ -34,7 +34,11 @@ groups that have been given permission (by an administrator in your organization
 **Policies**
 
 A document that specifies who can access which resources, and how. Access is granted at the group and compartment level, which means you can write a policy that gives a group a specific type of access within a specific compartment, or to the tenancy itself. If you give a group access to the tenancy, the group automatically gets the same type of access to all the compartments inside the tenancy. 
+
 By default everything is denied and you can add Allow Rules
+
+Policies that specify the compartment hierarchy down to the compartment being moved will automatically
+be updated when the policy is attached to a shared ancestor of the current and target parent
 
 **Instance principals**
 
