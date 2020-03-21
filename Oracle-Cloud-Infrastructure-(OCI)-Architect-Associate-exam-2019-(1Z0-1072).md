@@ -35,7 +35,7 @@ Dynamic groups allow you to group Oracle Cloud Infrastructure instances as princ
 
 Resource is a cloud object 
 
-[Regions and Availability Domains](https://docs.cloud.oracle.com/en-us/iaas/Content/General/Concepts/regions.htm)
+[Regions and Availability Domains. This topic describes the physical and logical organization of Oracle Cloud Infrastructure resources](https://docs.cloud.oracle.com/en-us/iaas/Content/General/Concepts/regions.htm)
 
 In general:
 
