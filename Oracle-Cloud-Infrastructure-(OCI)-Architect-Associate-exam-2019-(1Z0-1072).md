@@ -33,6 +33,8 @@ Dynamic groups allow you to group Oracle Cloud Infrastructure instances as princ
 
 **IAM resource component**
 
+Resource is a cloud object 
+
 [Regions and Availability Domains](https://docs.cloud.oracle.com/en-us/iaas/Content/General/Concepts/regions.htm)
 
 In general:
