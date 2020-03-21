@@ -10,6 +10,13 @@
 
 [IAM Level 100](https://www.youtube.com/playlist?list=PLKCk3OyNwIzuuA-wq2rVuxUE13rPTvzQZ)
 
+**Principals **– IAM users and Instance Principals
+
+**Authentication** - IAM service authenticates a Principal by
+* User name, Password
+* API Signing Key
+* Auth Tokens (do not expire)
+
 ## 1.1 Apply core Identity and Access Management components
 
 **Users**
