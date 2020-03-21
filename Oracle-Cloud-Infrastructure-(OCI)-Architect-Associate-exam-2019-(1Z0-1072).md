@@ -33,7 +33,7 @@ Dynamic groups allow you to group Oracle Cloud Infrastructure instances as princ
 
 **IAM resource component**
 
-Resource is a cloud object 
+Each Resource is a cloud object and has a unique ID (OCID)
 
 [Regions and Availability Domains. This topic describes the physical and logical organization of Oracle Cloud Infrastructure resources](https://docs.cloud.oracle.com/en-us/iaas/Content/General/Concepts/regions.htm)
 
