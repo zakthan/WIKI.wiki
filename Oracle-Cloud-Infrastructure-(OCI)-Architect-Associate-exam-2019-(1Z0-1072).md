@@ -92,9 +92,30 @@ Configurable up to 365 days (affects all regions and compartments)
 * Database Encryption: At rest and in Transit
 * Key Management
 
+# 2 Networking
+## 2.1 Apply design concepts related to VCN components
 
+Including subnets, route tables, security lists, and DNS options
 
+## 2.2 Describe Public and Private IP addresses and virtual NICs
 
+Reserved Public and Private IP
+
+## 2.3 Apply VCN connectivity options
+
+Internet gateway, remote peering connections, and local peering gateways, NAT and service gateway
+
+## 2.4 Understand remote network connectivity
+
+VPN and FastConnect using Dynamic Routing Gateway (DRG), connecting to on-premises environments
+
+## 2.5 Apply OCI Load Balancer concepts
+
+Listeners, backend sets, health checks, public and private load balancers, high availability design practices
+
+## 2.6 Apply OCI networking best practices
+
+Load balancing, VCN peering, VPN, FastConnect,fault tolerance
 
 
 
