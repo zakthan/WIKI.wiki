@@ -21,6 +21,10 @@
 
 **Authorization** - define specific privileges in policies and associating them with principals
 
+A **compartment **is a collection of related resources (VCN, instances,..) that can be accessed only by
+groups that have been given permission (by an administrator in your organization) 
+
+
 ## 1.1 Apply core Identity and Access Management components
 
 **Users**
