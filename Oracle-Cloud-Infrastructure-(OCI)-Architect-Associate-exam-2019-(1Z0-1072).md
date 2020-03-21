@@ -30,7 +30,7 @@
 **Policies**
 
 A document that specifies who can access which resources, and how. Access is granted at the group and compartment level, which means you can write a policy that gives a group a specific type of access within a specific compartment, or to the tenancy itself. If you give a group access to the tenancy, the group automatically gets the same type of access to all the compartments inside the tenancy. 
-By default everything is denied and you can add rulea with syntax 'Allow <subject> to <verb> <resource-type> in <location> where <conditions>' 
+By default everything is denied and you can add Allow Rules
 
 **Instance principals**
 
