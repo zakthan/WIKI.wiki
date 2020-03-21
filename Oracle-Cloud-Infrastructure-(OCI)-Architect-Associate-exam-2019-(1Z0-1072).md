@@ -73,6 +73,29 @@ Everything else is regional. Exception: Subnets were originally designed to be s
 
 [Best Practices for IAM in OCI](https://www.oracle.com/a/ocom/docs/best-practices-for-iam-on-oci.pdf)
 
-**Audit, encryption**
+**Audit**
+• API calls are logged and made available to customers
+
+Includes calls made via the Console, CLI, and SDKs
+
+• API for listing audit events
+
+New events available within 15 minutes. 90 days of history by default
+
+Configurable up to 365 days (affects all regions and compartments)
+
+• Searchable via the Console
+
+**Data Encryption**
+
+* Storage Encryption
+* Database Encryption: At rest and in Transit
+* Key Management
+
+
+
+
+
+
 
 
