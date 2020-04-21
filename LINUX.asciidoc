@@ -29,11 +29,10 @@ for file in /proc/*/status ; do awk '/VmSwap|Name/{printf " "$2 " " $3}END{ prin
 ps -eo stat,ppid,pid,user,pcpu,comm,wchan:32 | grep ^D
 
 == PROCESS STATE CODES
+
        Here are the different values that the s, stat and state output
 
-       specifiers (header "STAT" or "S") will display to describe the state of
-
-       a process.
+       specifiers (header "STAT" or "S") will display to describe the state of a process.
 
        D    Uninterruptible sleep (usually IO)
 
