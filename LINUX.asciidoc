@@ -24,3 +24,27 @@ Note that useradd will not create a home directory for such an user, regardless 
 = Sort processes by swap space used
 
 for file in /proc/*/status ; do awk '/VmSwap|Name/{printf " "$2 " " $3}END{ print ""}' $file; done | sort -k 2 -n -r | less
+
+= Find procceses in Uninterruptible sleep
+ps -eo stat,ppid,pid,user,pcpu,comm,wchan:32 | grep ^D
+
+== PROCESS STATE CODES
+       Here are the different values that the s, stat and state output
+
+       specifiers (header "STAT" or "S") will display to describe the state of
+
+       a process.
+
+       D    Uninterruptible sleep (usually IO)
+
+       R    Running or runnable (on run queue)
+
+       S    Interruptible sleep (waiting for an event to complete)
+
+       T    Stopped, either by a job control signal or because it is being traced.
+
+       W    paging (not valid since the 2.6.xx kernel)
+
+       X    dead (should never be seen)
+
+       Z    Defunct ("zombie") process, terminated but not reaped by its parent.
